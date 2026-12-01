@@ -1,0 +1,124 @@
+/* ===== v3: Branding com workflow de criação (M da Marka Lab e Lu da Lupatini) ===== */
+.brand2{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding-top:18px}
+.b-grade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.b-grade line{stroke:#161C22;stroke-width:1;vector-effect:non-scaling-stroke}
+.b-grade circle{fill:none;stroke:#1E262E;stroke-width:1;stroke-dasharray:4 5;vector-effect:non-scaling-stroke;opacity:0;transition:opacity .6s}
+.brand2[data-passo="1"] .b-grade circle,.brand2[data-passo="2"] .b-grade circle,.brand2[data-passo="3"] .b-grade circle{opacity:1}
+.fluxo{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:6px;list-style:none;counter-reset:f}
+.fluxo li{counter-increment:f;font:500 10px "Saira";letter-spacing:.12em;text-transform:uppercase;color:#4E5963;padding:3px 8px;border:1px solid #1E252C;border-radius:99px;transition:all .4s}
+.fluxo li:before{content:counter(f) " ";color:#3A444E}
+.brand2[data-passo="0"] .fluxo li:nth-child(1),.brand2[data-passo="1"] .fluxo li:nth-child(-n+2),.brand2[data-passo="2"] .fluxo li:nth-child(-n+3),.brand2[data-passo="3"] .fluxo li{color:#07080A;background:#FFD23F;border-color:#FFD23F}
+.brand2[data-passo="0"] .fluxo li:nth-child(1):before,.brand2[data-passo="1"] .fluxo li:nth-child(-n+2):before,.brand2[data-passo="2"] .fluxo li:nth-child(-n+3):before,.brand2[data-passo="3"] .fluxo li:before{color:#07080A}
+.b-logos{position:relative;width:170px;height:118px}
+.b-logo{position:absolute;left:50%;top:50%;translate:-50% -50%;opacity:0;transition:opacity .5s}
+.b-logo.ativo{opacity:1}
+.b-m{width:136px;aspect-ratio:309/228}
+.b-lu{width:104px;aspect-ratio:208/188}
+.b-logo img{width:100%;height:100%;opacity:0;transition:opacity .8s,filter .8s;filter:blur(6px)}
+.b-logo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.b-logo svg rect{fill:none;stroke:#FFD23F44;stroke-width:1;stroke-dasharray:3 4}
+.b-logo svg path{fill:none;stroke:#FFD23F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.b-logo svg circle{fill:#07080A;stroke:#FFD23F;stroke-width:2;opacity:0;transition:opacity .4s}
+.b-lu svg circle:first-of-type{fill:none;stroke-dasharray:4 4}
+.b-logo.ativo.desenha svg path{animation:traca2 1.2s var(--ease) forwards}
+.b-logo.ativo.desenha svg path:nth-of-type(2){animation-delay:.25s}
+.b-logo.ativo.desenha svg path:nth-of-type(3){animation-delay:.5s}
+@keyframes traca2{to{stroke-dashoffset:0}}
+.brand2:not([data-passo="0"]) .b-logo.ativo svg circle{opacity:1}
+.brand2[data-passo="2"] .b-logo.ativo img,.brand2[data-passo="3"] .b-logo.ativo img{opacity:1;filter:none}
+.brand2[data-passo="2"] .b-logo.ativo svg,.brand2[data-passo="3"] .b-logo.ativo svg{opacity:.35;transition:opacity .8s}
+.b-rodape{position:relative;display:flex;align-items:center;gap:14px}
+.b-nome{font:600 13px "Saira";letter-spacing:.06em;color:var(--prata2);min-width:110px;text-align:right}
+.brand2 .paleta i{scale:0;transition:scale .5s var(--ease),background .3s}
+.brand2[data-passo="3"] .paleta i{scale:1}
+.brand2[data-passo="3"] .paleta i:nth-child(2){transition-delay:.08s}.brand2[data-passo="3"] .paleta i:nth-child(3){transition-delay:.16s}.brand2[data-passo="3"] .paleta i:nth-child(4){transition-delay:.24s}
+.brand2 .paleta i{width:26px;height:26px;animation:none!important}
+
+/* ===== v3: Sites responsivos com a loja da Lupatini ===== */
+.sites{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.nav-sim{height:156px;display:flex;flex-direction:column}
+.nav-barra{align-items:center}
+.nav-barra span{margin-left:8px;font-size:9px;color:#5D6873;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-tela{position:relative;flex:1;overflow:hidden;background:#FCF6EA}
+.site-tela img{position:absolute;left:0;top:0;width:100%}
+.s-desk{animation:sDesk 7s var(--ease) infinite}
+.s-cel{opacity:0;animation:sCel 7s var(--ease) infinite}
+@keyframes sDesk{0%{opacity:1;translate:0 0}30%{opacity:1;translate:0 -18%}38%,64%{opacity:0;translate:0 -18%}72%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+@keyframes sCel{0%,30%{opacity:0;translate:0 0}38%{opacity:1;translate:0 0}62%{opacity:1;translate:0 -22%}70%,100%{opacity:0;translate:0 -22%}}
+.s-edita{position:absolute;border:1.5px dashed #3DFFB0;border-radius:4px;animation:sEdita 7s var(--ease) infinite;box-shadow:0 0 0 9999px #07080A22}
+.s-edita i{position:absolute;width:6px;height:6px;background:#3DFFB0;border-radius:1px}
+.s-edita i:nth-child(1){left:-4px;top:-4px}.s-edita i:nth-child(2){right:-4px;top:-4px}.s-edita i:nth-child(3){left:-4px;bottom:-4px}.s-edita i:nth-child(4){right:-4px;bottom:-4px}
+.s-edita small{position:absolute;left:-1px;top:-17px;font:600 8px "Saira";letter-spacing:.12em;text-transform:uppercase;background:#3DFFB0;color:#07080A;padding:1px 5px;border-radius:3px}
+@keyframes sEdita{0%,6%{left:36%;top:4%;width:28%;height:12%}14%,26%{left:5%;top:30%;width:44%;height:55%}34%{left:20%;top:8%;width:60%;height:16%}44%,56%{left:6%;top:20%;width:88%;height:30%}66%,100%{left:36%;top:4%;width:28%;height:12%}}
+.s-cursor{position:absolute;width:12px;height:16px;background:#fff;clip-path:polygon(0 0,0 100%,30% 72%,55% 100%,70% 92%,45% 65%,100% 62%);filter:drop-shadow(0 1px 2px #000);animation:sCursor 7s var(--ease) infinite}
+@keyframes sCursor{0%,6%{left:62%;top:15%}14%,26%{left:47%;top:82%}34%{left:78%;top:22%}44%,56%{left:90%;top:48%}66%,100%{left:62%;top:15%}}
+.s-chips{display:flex;gap:6px}
+.s-chips span{font:500 10px "Saira";letter-spacing:.1em;text-transform:uppercase;color:#5D6873;border:1px solid #1E252C;border-radius:99px;padding:3px 9px;animation:chip 7s infinite}
+.s-chips span:nth-child(2){animation-delay:1.2s}.s-chips span:nth-child(3){animation-delay:2.4s}.s-chips span:nth-child(4){animation-delay:3.6s}
+@keyframes chip{0%,100%{color:#5D6873;border-color:#1E252C;background:none}6%,20%{color:#07080A;background:#3DFFB0;border-color:#3DFFB0}}
+
+/* ===== v3: Painel com ícones, TikTok, WhatsApp e resultados ===== */
+.tela-menu button{display:flex;align-items:center;gap:10px}
+.tela-menu button svg{width:18px;height:18px;flex:none}
+.resultado{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.resultado>div{background:linear-gradient(90deg,#3DFFB014,#0E1115 60%);border:1px solid #1D3B30;border-radius:12px;padding:12px 14px}
+.resultado small{color:#8FD9BB;font-size:12px}
+.resultado b{display:block;font:600 22px "Saira";color:var(--verde);font-variant-numeric:tabular-nums}
+
+/* ===== v3: Cases com tipo de negócio e alcance da Luciany ===== */
+.negocio{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.negocio span{font:500 12px "Saira";letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;border:1px solid #2A3139;color:var(--prata)}
+.negocio span:first-child{background:var(--metal);color:#07080A;border:0}
+.case2-info .negocio{margin-top:-6px}
+.alcance{width:100%;background:#0A0C0F;border:1px solid #171B21;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.alcance>small{color:var(--cinza)}
+.al-linha{display:grid;grid-template-columns:120px 1fr;align-items:center;gap:10px;font-size:13px;color:var(--cinza)}
+.al-linha i{display:block;height:10px;border-radius:99px;background:#2A3139;width:0;transition:width 2s .5s var(--ease)}
+.al-linha.forte{color:var(--prata)}
+.al-linha.forte i{background:linear-gradient(90deg,#0F5C45,var(--verde));box-shadow:0 0 14px #3DFFB044}
+.ok .al-linha i{width:var(--w)}
+.alcance p{font-size:14px;color:#C3CDD5;line-height:1.5}
+
+/* ===== v3: Rodapé com a logo andando e o Lab rolando para trás do texto ===== */
+.rodape{position:relative;overflow:hidden;flex-direction:row!important;gap:0}
+.rod-pista{position:relative;flex:1;height:44px}
+.rod-logo{position:absolute;left:0;top:50%;display:flex;align-items:center;gap:10px;translate:0 -50%;animation:rodAnda 18s linear infinite}
+.rod-logo img{height:22px;width:auto}
+.rod-lab{animation:rodLab 18s linear infinite}
+@keyframes rodAnda{0%{translate:0 -50%;opacity:0}3%{opacity:1}75%{translate:var(--d1,200px) -50%;opacity:1}93%{translate:var(--d1,200px) -50%;opacity:1}97%,100%{translate:var(--d1,200px) -50%;opacity:0}}
+@keyframes rodLab{0%,42%{transform:none}82%,100%{transform:translateX(var(--d2,300px)) rotate(var(--giro,720deg))}}
+.rod-txt{position:relative;z-index:2;background:var(--preto);padding:10px 0 10px 28px;box-shadow:-46px 0 30px 6px var(--preto);white-space:nowrap}
+@media (max-width:520px){
+  .rodape{flex-direction:row!important;padding:24px 16px}
+  .rod-logo img{height:16px}
+  .rod-txt{font-size:10px;white-space:normal;max-width:46%;text-align:right;padding-left:14px}
+  .resultado{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .resultado b{font-size:16px}
+  .fluxo li{font-size:9px;padding:2px 6px}
+}
+@media (max-width:900px){
+  .tela-menu button{gap:8px}
+  .al-linha{grid-template-columns:110px 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .rod-logo,.rod-lab,.s-desk,.s-cel,.s-edita,.s-cursor,.s-chips span{animation:none!important}
+  .s-cel{display:none}
+}
+.tela-corpo{grid-template-columns:220px 1fr}
+.camp{grid-template-columns:28px 1fr 80px 120px}
+@media (max-width:900px){.tela-corpo{grid-template-columns:1fr}.camp{grid-template-columns:28px 1fr 80px}}
+@media (max-width:520px){.rod-txt{box-shadow:-18px 0 12px 2px var(--preto);padding-left:10px}.resultado b{font-size:14px;white-space:nowrap}.resultado>div{padding:10px}.resultado small{font-size:11px}}
+
+/* ===== v4: case com projeção e números do mês ===== */
+.case.ok .barra.antes i{height:7%}
+.case.ok .barra.depois i{height:55%}
+.barra.projecao i{background:repeating-linear-gradient(-45deg,#3DFFB01A 0 8px,transparent 8px 16px);border:1.5px dashed #3DFFB0;border-bottom:0}
+.case.ok .barra.projecao i{height:100%;transition-delay:.6s}
+.barra.projecao .valor{color:var(--verde)}
+.case-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%}
+.case-nums>div{background:#0A0C0F;border:1px solid #171B21;border-radius:12px;padding:10px 12px}
+.case-nums b{display:block;font:600 22px "Saira";color:var(--prata)}
+.case-nums small{color:var(--cinza);font-size:12px;line-height:1.3;display:block}
+@media (max-width:520px){.case-nums b{font-size:17px}.case-nums small{font-size:11px}}
+.camp{grid-template-columns:28px 1fr 130px 110px}.camp span{white-space:nowrap}@media (max-width:900px){.camp{grid-template-columns:28px 1fr auto}.camp span:nth-child(2){white-space:normal}}
+.barra .valor{white-space:nowrap;font-size:clamp(15px,1.7vw,24px)}.case-graf{gap:clamp(10px,2.5vw,32px)}

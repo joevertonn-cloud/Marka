@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marka Lab · Laboratório de marcas</title>
+<meta name="description" content="Marka Lab: branding, anúncios no Meta e Google, Google Meu Negócio, conteúdo e automação com IA no WhatsApp para pequenas empresas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style-v2.css">
+<link rel="stylesheet" href="style-v3.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="topo-logo"><img src="assets/logo-m.png" alt=""><span>Marka Lab</span></a>
+  <nav><a href="#servicos">Serviços</a><a href="#painel">Performance</a><a href="#cases">Cases</a><a href="#fundadores">Quem somos</a></nav>
+  <a href="#contato" class="btn btn-sm">Fale com a gente</a>
+</header>
+
+<!-- HERO: a bolinha cai, quica, explode e revela a marca -->
+<section class="hero" id="inicio">
+  <canvas id="palco"></canvas>
+  <div class="hero-marca" id="heroMarca">
+    <img class="hero-m" src="assets/logo-m.png" alt="Marka Lab">
+    <img class="hero-texto" src="assets/logo-texto.png" alt="">
+  </div>
+  <div class="hero-copy" id="heroCopy">
+    <p class="tag">Laboratório de marcas</p>
+    <h1>Sua marca no lugar certo.<br><em>Vendendo todo dia.</em></h1>
+    <p class="hero-sub">Branding, anúncios, Google Meu Negócio, conteúdo e IA no WhatsApp para pequenas empresas crescerem com estratégia.</p>
+    <div class="hero-btns"><a href="#contato" class="btn">Quero crescer</a><a href="#cases" class="btn btn-linha">Ver resultados</a></div>
+  </div>
+  <button class="replay" id="replay" aria-label="Repetir animação">↻ repetir</button>
+  <div class="rolar">role</div>
+</section>
+
+<div class="letreiro" aria-hidden="true"><div>
+  <span>Branding</span><i>✦</i><span>Meta Ads</span><i>✦</i><span>Google Ads</span><i>✦</i><span>TikTok Ads</span><i>✦</i><span>Sites responsivos</span><i>✦</i><span>Google Meu Negócio</span><i>✦</i><span>Instagram</span><i>✦</i><span>IA no WhatsApp</span><i>✦</i><span>Carrosséis automáticos</span><i>✦</i><span>E-commerce</span><i>✦</i>
+  <span>Branding</span><i>✦</i><span>Meta Ads</span><i>✦</i><span>Google Ads</span><i>✦</i><span>TikTok Ads</span><i>✦</i><span>Sites responsivos</span><i>✦</i><span>Google Meu Negócio</span><i>✦</i><span>Instagram</span><i>✦</i><span>IA no WhatsApp</span><i>✦</i><span>Carrosséis automáticos</span><i>✦</i><span>E-commerce</span><i>✦</i>
+</div></div>
+
+<!-- SERVIÇOS com mini animações -->
+<section class="secao" id="servicos">
+  <div class="secao-cab revela"><p class="tag">O que a gente faz</p><h2>Um laboratório.<br>Todas as peças da sua presença digital.</h2></div>
+  <div class="bento">
+
+    <article class="card c-ads revela">
+      <div class="viz ads">
+        <div class="ads-top"><b>Campanhas</b><span class="pill on">● ativo</span></div>
+        <div class="ads-row"><span>Conversas hoje</span><span class="num" data-base="34" data-step="1">34</span></div>
+        <div class="ads-row"><span>Custo por conversa</span><span class="num money" data-base="1.25" data-step="-0.004">R$ 1,25</span></div>
+        <div class="ads-row"><span>Retorno (ROAS)</span><span class="num x" data-base="9.6" data-step="0.03">9,6x</span></div>
+        <svg class="spark" viewBox="0 0 200 50" preserveAspectRatio="none"><path d="M0 44 L25 40 L50 42 L75 30 L100 33 L125 22 L150 18 L175 10 L200 4"/></svg>
+      </div>
+      <h3>Tráfego pago</h3><p>Anúncios no Meta e no Google feitos para gerar conversa e venda, não só curtida.</p>
+    </article>
+
+    <article class="card c-gmn revela">
+      <div class="viz gmn">
+        <div class="mapa"><span class="pino"></span><span class="onda"></span></div>
+        <div class="gmn-info"><b>Sua Empresa</b><span class="estrelas"><i></i><i></i><i></i><i></i><i></i></span><small>Aberto agora · <span class="num" data-base="342" data-step="1">342</span> rotas este mês</small></div>
+      </div>
+      <h3>Google Meu Negócio</h3><p>Perfil otimizado para aparecer no mapa quando procuram o que você vende perto.</p>
+    </article>
+
+    <article class="card c-brand revela">
+      <div class="viz brand2" id="brand2">
+        <svg class="b-grade" viewBox="0 0 400 210" preserveAspectRatio="none" aria-hidden="true"><g><line x1="0" y1="35" x2="400" y2="35"/><line x1="0" y1="70" x2="400" y2="70"/><line x1="0" y1="105" x2="400" y2="105"/><line x1="0" y1="140" x2="400" y2="140"/><line x1="0" y1="175" x2="400" y2="175"/><line x1="50" y1="0" x2="50" y2="210"/><line x1="100" y1="0" x2="100" y2="210"/><line x1="150" y1="0" x2="150" y2="210"/><line x1="200" y1="0" x2="200" y2="210"/><line x1="250" y1="0" x2="250" y2="210"/><line x1="300" y1="0" x2="300" y2="210"/><line x1="350" y1="0" x2="350" y2="210"/></g><circle cx="200" cy="100" r="70"/><circle cx="200" cy="100" r="40"/></svg>
+        <ol class="fluxo"><li>Esboço</li><li>Grid</li><li>Vetor</li><li>Paleta</li></ol>
+        <div class="b-logos">
+          <div class="b-logo b-m">
+            <img src="assets/logo-m.png" alt="Logo Marka Lab">
+            <svg viewBox="0 0 309 228" preserveAspectRatio="none" aria-hidden="true"><rect x="1" y="1" width="307" height="226"/><path pathLength="1" d="M2 2 L155 150 L307 2"/><path pathLength="1" d="M20 228 L20 100 L155 205 L290 100 L290 228"/><circle cx="2" cy="2" r="4"/><circle cx="155" cy="150" r="4"/><circle cx="307" cy="2" r="4"/><circle cx="155" cy="205" r="4"/></svg>
+          </div>
+          <div class="b-logo b-lu">
+            <img src="assets/logo-lu.png" alt="Logo Lupatini">
+            <svg viewBox="0 0 208 188" preserveAspectRatio="none" aria-hidden="true"><rect x="1" y="1" width="206" height="186"/><path pathLength="1" d="M14 6 L14 170"/><path pathLength="1" d="M100 6 L100 92 A50 50 0 0 0 200 92 L200 6"/><path pathLength="1" d="M6 180 C50 160 110 182 202 150"/><circle cx="150" cy="92" r="50"/><circle cx="14" cy="6" r="4"/><circle cx="100" cy="6" r="4"/><circle cx="200" cy="6" r="4"/></svg>
+          </div>
+        </div>
+        <div class="b-rodape"><span class="b-nome" id="bNome">Marka Lab</span><div class="paleta" id="bPaleta"><i style="--c:#0B0D10"></i><i style="--c:#9FB4C2"></i><i style="--c:#E9EEF2"></i><i style="--c:#3DFFB0"></i></div></div>
+      </div>
+      <h3>Branding</h3><p>Logo, paleta, tipografia e identidade que fazem sua marca ser lembrada.</p>
+    </article>
+
+    <article class="card c-zap revela">
+      <div class="viz zap" id="zap"></div>
+      <h3>IA no WhatsApp</h3><p>Atendimento automático 24h que responde, qualifica e agenda enquanto você trabalha.</p>
+    </article>
+
+    <article class="card c-carrossel revela">
+      <div class="viz carrossel"><div class="slides"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div><small class="gerando">gerando carrossel<span>...</span></small></div>
+      <h3>Carrosséis automáticos</h3><p>Sistema que cria carrosséis para o Instagram da sua empresa no padrão da sua marca.</p>
+    </article>
+
+    <article class="card c-insta revela">
+      <div class="viz insta"><div class="grade"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="seg"><b class="num" data-base="12480" data-step="7">12.480</b><small>seguidores</small></div></div>
+      <h3>Conteúdo e Instagram</h3><p>Calendário, roteiro e criação de conteúdo que conversa com quem compra.</p>
+    </article>
+
+    <article class="card c-tiktok revela">
+      <div class="viz tiktok">
+        <div class="tt-cel"><div class="tt-video"><span class="tt-bola"></span></div><div class="tt-barra"><i></i></div><div class="tt-cor"><i>❤</i><i>❤</i><i>❤</i><i>❤</i></div></div>
+        <div class="tt-dados"><b class="num" data-base="128400" data-step="530">128.400</b><small>visualizações</small><span class="pill on">Anúncio</span></div>
+      </div>
+      <h3>TikTok Ads</h3><p>Anúncios em vídeo curto para alcançar quem ainda não conhece sua marca.</p>
+    </article>
+
+    <article class="card c-sites revela">
+      <div class="viz sites"><div class="nav-sim"><div class="nav-barra"><i></i><i></i><i></i><span>lupatinibeachwear.com.br</span></div><div class="site-tela"><img class="s-desk" src="assets/lupatini-desk.webp" alt="Site da Lupatini no computador"><img class="s-cel" src="assets/lupatini-cel.webp" alt="Site da Lupatini no celular"><div class="s-edita"><i></i><i></i><i></i><i></i><small>editando</small></div><span class="s-cursor"></span></div></div><div class="s-chips"><span>Layout</span><span>Cores</span><span>Fotos</span><span>Velocidade</span></div></div>
+      <h3>Sites responsivos</h3><p>Sites e lojas virtuais rápidos, com motion, que funcionam bem no computador e no celular. Na tela: a loja da Lupatini.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- PAINEL: tela tipo gerenciador -->
+<section class="secao" id="painel">
+  <div class="secao-cab revela"><p class="tag">Performance</p><h2>A gente acompanha cada número.<br>Você acompanha as vendas.</h2></div>
+  <div class="tela revela">
+    <div class="tela-barra"><i></i><i></i><i></i><span>painel.markalab.com.br</span></div>
+    <div class="tela-corpo">
+      <aside class="tela-menu">
+        <button class="ativo" data-aba="meta"><svg viewBox="0 0 24 24"><path d="M3 15c0-4 2-8 4.5-8 3 0 5.5 10 9 10 2 0 3.5-2 3.5-5s-1.5-5-3.5-5c-3.5 0-6 10-9 10C5 17 3 16.5 3 15z" fill="none" stroke="#0A7CFF" stroke-width="2.2"/></svg>Meta Ads</button>
+        <button data-aba="google"><svg viewBox="0 0 24 24"><path d="M10 3l-7 12.5" stroke="#FBBC04" stroke-width="4.5" stroke-linecap="round"/><path d="M10 3l7.5 13" stroke="#4285F4" stroke-width="4.5" stroke-linecap="round"/><circle cx="4.5" cy="17" r="3" fill="#34A853"/></svg>Google Ads</button>
+        <button data-aba="tiktok"><svg viewBox="0 0 24 24"><g fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M13 4v11a3.5 3.5 0 1 1-3.5-3.5M13 4c.5 2.5 2.5 4 5 4" stroke="#25F4EE" transform="translate(-1 -1)"/><path d="M13 4v11a3.5 3.5 0 1 1-3.5-3.5M13 4c.5 2.5 2.5 4 5 4" stroke="#FE2C55" transform="translate(1 1)"/><path d="M13 4v11a3.5 3.5 0 1 1-3.5-3.5M13 4c.5 2.5 2.5 4 5 4" stroke="#fff"/></g></svg>TikTok Ads</button>
+        <button data-aba="gmn"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z" fill="#4285F4"/><circle cx="12" cy="10" r="2.6" fill="#0B0D10"/></svg>Meu Negócio</button>
+        <button data-aba="zap"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="#25D366"/><path d="M9 8.5c.3-.6.7-.6 1-.6l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.6 1.1 1.5 2 2.6 2.6l.5-.4c.2-.2.4-.3.7-.2l1.4.6c0 .3 0 .7-.6 1-.6.4-1.7.5-3.4-.6-1.4-.9-2.4-2.1-2.9-3.4-.4-1-.2-1.7.1-2.1z" fill="#fff"/></svg>WhatsApp Business</button>
+        <button data-aba="insta"><svg viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".4" stop-color="#FA7E1E"/><stop offset=".7" stop-color="#D62976"/><stop offset="1" stop-color="#962FBF"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#D62976"/></svg>Instagram</button>
+      </aside>
+      <div class="tela-main">
+        <div class="kpis">
+          <div class="kpi"><small id="k1n">Investimento</small><b id="k1">R$ 0</b></div>
+          <div class="kpi"><small id="k2n">Conversas</small><b id="k2">0</b></div>
+          <div class="kpi"><small id="k3n">Vendas</small><b id="k3">0</b></div>
+          <div class="kpi destaque"><small id="k4n">Retorno</small><b id="k4">0x</b></div>
+        </div>
+        <div class="grafico"><svg viewBox="0 0 600 180" preserveAspectRatio="none" id="graf"><defs><linearGradient id="gf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3DFFB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DFFB0" stop-opacity="0"/></linearGradient></defs><path id="grafArea" fill="url(#gf)"/><path id="grafLinha" fill="none" stroke="#3DFFB0" stroke-width="2.5"/></svg></div>
+        <div class="resultado"><div><small id="r1n">Faturamento</small><b id="r1">R$ 0</b></div><div><small id="r2n">Vendas</small><b id="r2">0</b></div><div><small id="r3n">Taxa de conversão</small><b id="r3">0</b></div></div>
+        <div class="campanhas" id="campanhas"></div>
+      </div>
+    </div>
+    <p class="nota">Painel ilustrativo com os números de novembro do case Lupatini Beachwear.</p>
+  </div>
+</section>
+
+<!-- CASE -->
+<section class="secao" id="cases">
+  <div class="secao-cab revela"><p class="tag">Cases</p><h2>Lupatini Beachwear</h2><p class="negocio"><span>E-commerce</span><span>Moda praia</span></p><p class="lead">Multimarcas de moda praia e fitness em Uberlândia (MG). Em novembro estruturamos a loja virtual, os anúncios e a presença no Google para a Black Friday.</p></div>
+  <div class="case revela" id="case">
+    <div class="case-graf">
+      <div class="barra antes"><span class="valor">R$ 2 mil</span><i></i><small>Antes<br>faturamento mensal</small></div>
+      <div class="barra depois"><span class="valor"><span id="caseNum">R$ 2 mil</span></span><i></i><small>Novembro<br>com a Marka Lab</small></div>
+      <div class="barra projecao"><span class="valor">R$ 29 mil</span><i></i><small>Projeção<br>dezembro</small></div>
+    </div>
+    <div class="case-lado">
+      <div class="multi"><b id="caseX">1x</b><span>de faturamento<br>no primeiro mês</span></div>
+      <div class="case-nums"><div><b>R$ 1.700</b><small>investidos em anúncios no mês</small></div><div><b>100</b><small>pedidos pela loja virtual</small></div><div><b>80%</b><small>das vendas na Black Friday</small></div></div>
+      <div class="case-dupla">
+        <div class="zapcresce">
+          <div class="zc-cab"><small>Conversas no WhatsApp</small><span class="sobe">↑ crescendo</span></div>
+          <div class="zc-graf">
+            <svg viewBox="0 0 300 160" preserveAspectRatio="none">
+              <g class="grade-g"><line x1="0" y1="32" x2="300" y2="32"/><line x1="0" y1="64" x2="300" y2="64"/><line x1="0" y1="96" x2="300" y2="96"/><line x1="0" y1="128" x2="300" y2="128"/><line x1="60" y1="0" x2="60" y2="160"/><line x1="120" y1="0" x2="120" y2="160"/><line x1="180" y1="0" x2="180" y2="160"/><line x1="240" y1="0" x2="240" y2="160"/></g>
+              <path id="zapArea" d="M0 150 C40 148 70 140 100 126 S160 100 190 74 S250 30 300 14 L300 160 L0 160Z" fill="url(#zg)"/>
+              <defs><linearGradient id="zg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3DFFB0" stop-opacity=".28"/><stop offset="1" stop-color="#3DFFB0" stop-opacity="0"/></linearGradient></defs>
+              <path id="zapLinha" d="M0 150 C40 148 70 140 100 126 S160 100 190 74 S250 30 300 14" fill="none" stroke="#3DFFB0" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <circle id="zapPonto" cx="300" cy="14" r="5" fill="#3DFFB0"/>
+            </svg>
+            <div class="zc-eixo"><span>Antes</span><span>Mês 1</span></div>
+          </div>
+        </div>
+        <ul class="tarefas">
+          <li>Layout novo com identidade e motion</li>
+          <li>Campanhas no Meta e Google Ads</li>
+          <li>231 produtos com nomes otimizados para o Google</li>
+          <li>Cores e variações padronizadas</li>
+          <li>Galeria de fotos ajustada no celular</li>
+          <li>Site mais leve e rápido</li>
+        </ul>
+      </div>
+      <a class="btn btn-linha" href="https://lupatinibeachwear.com.br" target="_blank" rel="noopener">Ver a loja</a>
+    </div>
+  </div>
+
+  <div class="case case-site revela" id="case2">
+    <div class="case2-info">
+      <p class="tag">Case · Site</p>
+      <h3>Luciany Barboza</h3>
+      <p class="negocio"><span>Portfólio profissional</span><span>Promotora de eventos</span></p>
+      <p class="lead">Promotora de eventos em Olinda e Recife. Criamos um site portfólio que apresenta o trabalho dela para marcas e agências e leva o contato direto para a conversa.</p>
+      <div class="alcance">
+        <small>Alcance do currículo</small>
+        <div class="al-linha"><span>Currículo em PDF</span><i style="--w:22%"></i></div>
+        <div class="al-linha forte"><span>Portfólio online</span><i style="--w:100%"></i></div>
+        <p>Com um portfólio apresentável, empresas e agências passaram a conhecer o trabalho dela em segundos, pelo celular. Hoje ela consegue mais trabalhos na área.</p>
+      </div>
+      <ul class="tarefas">
+        <li>Site responsivo com motion</li>
+        <li>Portfólio organizado por tipo de ação</li>
+        <li>Ficha de casting para agências</li>
+        <li>Contato direto em um toque</li>
+      </ul>
+      <a class="btn btn-linha" href="https://lucianybarboza.netlify.app" target="_blank" rel="noopener">Ver o site</a>
+    </div>
+    <div class="mockups">
+      <div class="m-desk"><div class="tela-barra"><i></i><i></i><i></i><span>lucianybarboza.netlify.app</span></div><div class="m-vp"><iframe data-src="https://lucianybarboza.netlify.app" title="Site Luciany Barboza (computador)" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="m-cel"><div class="m-vp"><iframe data-src="https://lucianybarboza.netlify.app" title="Site Luciany Barboza (celular)" loading="lazy" tabindex="-1"></iframe></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="secao" id="processo">
+  <div class="secao-cab revela"><p class="tag">Como funciona</p><h2>Do diagnóstico à escala.</h2></div>
+  <ol class="passos">
+    <li class="revela"><b>01</b><h3>Diagnóstico</h3><p>Olhamos sua marca, seu perfil no Google, seu Instagram e seus números.</p></li>
+    <li class="revela"><b>02</b><h3>Marca</h3><p>Ajustamos a identidade e a mensagem para o cliente certo.</p></li>
+    <li class="revela"><b>03</b><h3>Tráfego e IA</h3><p>Anúncios rodando e WhatsApp automatizado para não perder nenhum contato.</p></li>
+    <li class="revela"><b>04</b><h3>Escala</h3><p>Medimos, otimizamos e aumentamos o que dá resultado.</p></li>
+  </ol>
+</section>
+
+<!-- FUNDADORES -->
+<section class="secao" id="fundadores">
+  <div class="secao-cab revela"><p class="tag">Quem somos</p><h2>Quem está no laboratório.</h2></div>
+  <div class="fundadores">
+    <figure class="fundador revela">
+      <div class="foto"><img src="assets/fundador-1.webp" alt="Gabriel J., fundador da Marka Lab"></div>
+      <figcaption>
+        <div class="f-nome"><b>Gabriel J.</b><span>Fundador</span></div>
+        <p>Conteúdo digital, YouTube e Inteligência Artificial.</p>
+        <button class="btn btn-linha btn-sm ler-mais" data-bio="gabriel">Ler mais sobre o Gabriel</button>
+      </figcaption>
+    </figure>
+    <figure class="fundador revela">
+      <div class="foto"><img src="assets/fundador-2.webp" alt="Joeverton R., fundador da Marka Lab"></div>
+      <figcaption>
+        <div class="f-nome"><b>Joeverton R.</b><span>Fundador</span></div>
+        <p>Design gráfico, tráfego pago, e-commerce e qualidade de IA.</p>
+        <button class="btn btn-linha btn-sm ler-mais" data-bio="joeverton">Ler mais sobre o Joeverton</button>
+      </figcaption>
+    </figure>
+  </div>
+  <dialog class="bio" id="bio">
+    <button class="bio-fechar" aria-label="Fechar">✕</button>
+    <div class="bio-corpo"><img id="bioFoto" alt=""><div><p class="tag">Fundador · Marka Lab</p><h3 id="bioNome"></h3><p id="bioTexto"></p><a href="#contato" class="btn btn-sm bio-cta">Falar com a gente</a></div></div>
+  </dialog>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contato">
+  <img src="assets/logo-m.png" alt="" class="cta-m">
+  <div class="cta-alvo" id="ctaAlvo"><img src="assets/logo-m.png" alt=""></div>
+  <h2 class="revela">Bora colocar sua marca<br>para vender?</h2>
+  <p class="cta-texto revela">Seu cliente já está procurando o que você vende: no Google, no Instagram, no TikTok. A pergunta é se ele vai encontrar você ou o concorrente. Chama a gente no WhatsApp e, em uma conversa rápida, mostramos onde sua marca está perdendo vendas e o que fazer para virar esse jogo.</p>
+  <ul class="cta-lista revela"><li>Análise da sua marca sem compromisso</li><li>Plano feito para o seu negócio</li><li>Foco em resultado, não em curtida</li></ul>
+  <a href="#" class="btn btn-grande revela">Falar no WhatsApp</a>
+</section>
+
+<footer class="rodape" id="rodape">
+  <div class="rod-pista"><div class="rod-logo" id="rodLogo"><img class="rod-marka" src="assets/logo-marka.png" alt="Marka"><img class="rod-lab" src="assets/logo-lab.png" alt="Lab"></div></div>
+  <small class="rod-txt">© 2026 Marka Lab · Laboratório de marcas</small>
+</footer>
+
+<script src="app.js"></script>
+<script src="app-v2.js"></script>
+<script src="app-v3.js"></script>
+</body>
+</html>
