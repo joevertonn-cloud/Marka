@@ -40,5 +40,7 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 
 ## Pendências
 
-- Número do WhatsApp no botão "Falar no WhatsApp" (`index.html`, procure por `Falar no WhatsApp`).
+O WhatsApp do botão está em `index.html` (procure por `wa.me`).
+
+
 - Instagram e e-mail de contato.
