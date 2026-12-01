@@ -16,6 +16,17 @@ python -m http.server 5518
 
 e abra http://localhost:5518
 
+**Dar acesso ao sócio:** no GitHub, abra o repositório → Settings → Collaborators → "Add people" e
+digite o usuário dele. Depois de aceitar o convite, ele edita do mesmo jeito.
+
+**Algo deu errado?** No Cloudflare: Workers e Pages → marka → Implantações. Em uma versão antiga,
+clique nos três pontinhos → "Reverter para esta implantação" e o site volta na hora.
+
+## Endereços
+
+- https://markalab.com.br (domínio, DNS na Cloudflare; registro na KingHost)
+- https://marka-38x.pages.dev (endereço do Cloudflare Pages, sempre funciona)
+
 ## Onde fica cada coisa
 
 | Arquivo | O que tem |
