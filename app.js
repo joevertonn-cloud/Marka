@@ -104,7 +104,7 @@ setInterval(() => {
   $$('.card.ok .num').forEach(el => {
     let v = parseFloat(el.dataset.v ?? el.dataset.base); const st = parseFloat(el.dataset.step);
     if (Math.random() < 0.6) v += st * (0.5 + Math.random());
-    if (el.classList.contains('money')) v = Math.max(1.05, v); if (el.classList.contains('x')) v = Math.min(11.5, v);
+    if (el.classList.contains('money')) v = Math.max(0.68, v); if (el.classList.contains('x')) v = Math.min(13.8, v);
     el.dataset.v = v;
     el.textContent = el.classList.contains('money') ? 'R$ ' + v.toFixed(2).replace('.', ',') : el.classList.contains('x') ? v.toFixed(1).replace('.', ',') + 'x' : fmtInt(v);
   });
@@ -140,24 +140,26 @@ setInterval(() => {
 
 /* ---------- PAINEL tipo gerenciador ---------- */
 (() => {
-  // Números de novembro do cliente de referência (e-commerce de moda praia), coerentes entre si:
-  // Meta R$ 12.000 + Google Shopping R$ 2.520 + TikTok R$ 1.440 = ~R$ 16 mil; investimento total R$ 1.700.
+  // Números de novembro do cliente de referência (moda praia), coerentes entre si (ticket médio ~R$ 69):
+  // Total R$ 16.000 em 233 vendas = loja virtual 93 pedidos (R$ 6.400) + WhatsApp 140 vendas (R$ 9.600, 60%).
+  // Anúncios R$ 900 = Meta 640 (120 vendas, R$ 8.240) + Google Shopping 180 (18, R$ 1.240) + TikTok 80 (18, R$ 1.240).
+  // O restante (R$ 5.280) veio do orgânico: Instagram, Google Meu Negócio e clientes que voltaram.
   const dados = {
-    meta: { k: [['Investimento no mês', 1200, 'R$ '], ['Conversas', 980], ['Vendas', 64], ['Retorno', 10, '', 'x']],
-      r: [['Faturamento', 12000, 'R$ '], ['Vendas', 64], ['Taxa de conversão', 6.5, '', '%']],
-      camp: [['Conversas · Black Friday', 'R$ 1,10/conv.', '620 conv.'], ['Catálogo · Biquínis', 'R$ 1,45/conv.', '250 conv.'], ['Remarketing · Carrinho', 'R$ 1,42/conv.', '110 conv.']], bf: true },
-    google: { k: [['Investimento no mês', 400, 'R$ '], ['Cliques', 890], ['Vendas', 18], ['Retorno', 6.3, '', 'x']],
-      r: [['Faturamento', 2520, 'R$ '], ['Vendas', 18], ['Taxa de conversão', 2, '', '%']],
-      camp: [['Shopping · Biquínis', 'R$ 0,42/clique', '11 vendas'], ['Shopping · Maiôs', 'R$ 0,48/clique', '5 vendas'], ['Shopping · Saídas de praia', 'R$ 0,51/clique', '2 vendas']] },
-    tiktok: { k: [['Investimento no mês', 100, 'R$ '], ['Visualizações', 24000], ['Cliques', 620], ['Retorno', 14.4, '', 'x']],
-      r: [['Faturamento', 1440, 'R$ '], ['Vendas', 18], ['Taxa de conversão', 2.9, '', '%']],
-      camp: [['Vídeo · Provador', 'R$ 0,16/clique', '10 vendas'], ['Spark Ads · Cliente', 'R$ 0,15/clique', '5 vendas'], ['Vídeo · Black Friday', 'R$ 0,18/clique', '3 vendas']], bf: true },
+    meta: { k: [['Investimento no mês', 640, 'R$ '], ['Conversas', 800], ['Vendas', 120], ['Retorno', 12.9, '', 'x']],
+      r: [['Faturamento', 8240, 'R$ '], ['Vendas', 120], ['Taxa de conversão', 15, '', '%']],
+      camp: [['Conversas · Black Friday', 'R$ 0,75/conv.', '520 conv.'], ['Catálogo · Biquínis', 'R$ 0,85/conv.', '190 conv.'], ['Remarketing · Carrinho', 'R$ 0,95/conv.', '90 conv.']], bf: true },
+    google: { k: [['Investimento no mês', 180, 'R$ '], ['Cliques', 450], ['Vendas', 18], ['Retorno', 6.9, '', 'x']],
+      r: [['Faturamento', 1240, 'R$ '], ['Vendas', 18], ['Taxa de conversão', 4, '', '%']],
+      camp: [['Shopping · Biquínis', 'R$ 0,38/clique', '11 vendas'], ['Shopping · Maiôs', 'R$ 0,42/clique', '5 vendas'], ['Shopping · Saídas de praia', 'R$ 0,45/clique', '2 vendas']] },
+    tiktok: { k: [['Investimento no mês', 80, 'R$ '], ['Visualizações', 19000], ['Cliques', 500], ['Retorno', 15.5, '', 'x']],
+      r: [['Faturamento', 1240, 'R$ '], ['Vendas', 18], ['Taxa de conversão', 3.6, '', '%']],
+      camp: [['Vídeo · Provador', 'R$ 0,16/clique', '10 vendas'], ['Spark Ads · Cliente', 'R$ 0,15/clique', '5 vendas'], ['Vídeo · Black Friday', 'R$ 0,17/clique', '3 vendas']], bf: true },
     gmn: { k: [['Visualizações do perfil', 2860], ['Pesquisas', 1540], ['Cliques no site', 118], ['Avaliação', 4.9, '', '★']],
       r: [['Pedidos de rota', 74], ['Ligações', 38], ['Mensagens', 26]],
       camp: [['Pesquisa "moda praia Uberlândia"', '54%', '830'], ['Pesquisa pelo nome da loja', '31%', '480'], ['Busca no mapa', '15%', '230']] },
-    zap: { k: [['Conversas no mês', 1200], ['Vindas dos anúncios', 980], ['Links de pagamento', 210], ['Vendas fechadas', 66]],
-      r: [['Faturamento', 12340, 'R$ '], ['Vendas', 66], ['Taxa de conversão', 5.5, '', '%']],
-      camp: [['Resposta automática com catálogo', '< 2 min', '1.200 conv.'], ['Link de pagamento', '210 enviados', '66 pagos'], ['Recuperação de carrinho', '48 lembretes', '9 vendas']], bf: true },
+    zap: { k: [['Conversas no mês', 1200], ['Vindas dos anúncios', 800], ['Links de pagamento', 260], ['Vendas fechadas', 140]],
+      r: [['Faturamento', 9600, 'R$ '], ['Vendas', 140], ['Taxa de conversão', 11.7, '', '%']],
+      camp: [['Resposta automática com catálogo', '< 2 min', '1.200 conv.'], ['Link de pagamento', '260 enviados', '128 pagos'], ['Recuperação de carrinho', '60 lembretes', '12 vendas']], bf: true },
     insta: { k: [['Seguidores', 4470], ['Alcance no mês', 52000], ['Salvamentos', 640], ['Engajamento', 4.6, '', '%']],
       r: [['Novos seguidores', 1000, '+'], ['Seguidores que compraram', 14], ['Compartilhamentos', 410]],
       camp: [['Reels · Provador Black Friday', '21 mil alc.', '+310 seg.'], ['Carrossel · Como escolher o biquíni', '260 salv.', '+180 seg.'], ['Stories · Caixinha de dúvidas', '96 respostas', '12 vendas']] },
