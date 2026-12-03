@@ -92,6 +92,22 @@ const fmtInt = n => Math.round(n).toLocaleString('pt-BR');
 /* ---------- topo some ao rolar para baixo ---------- */
 (() => { let y0 = 0; addEventListener('scroll', () => { const y = scrollY; $('.topo').classList.toggle('esconde', y > y0 && y > 200); y0 = y; }, { passive: true }); })();
 
+/* ---------- menu do celular ---------- */
+(() => {
+  const topo = $('.topo'), btn = $('.menu-btn');
+  const abre = sim => {
+    topo.classList.toggle('aberto', sim);
+    btn.setAttribute('aria-expanded', sim);
+    btn.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu');
+  };
+  const aberto = () => topo.classList.contains('aberto');
+  btn.addEventListener('click', () => abre(!aberto()));
+  topo.addEventListener('click', e => { if (e.target.closest('a')) abre(false); });
+  addEventListener('click', e => { if (aberto() && !e.target.closest('.topo nav, .menu-btn')) abre(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && aberto()) { abre(false); btn.focus(); } });
+  matchMedia('(min-width:901px)').addEventListener('change', e => { if (e.matches) abre(false); });
+})();
+
 /* ---------- revela ao rolar ---------- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('ok'); io.unobserve(e.target); e.target.dispatchEvent(new Event('visivel')); } }), { threshold: 0.2 });
 $$('.revela').forEach(el => io.observe(el));
