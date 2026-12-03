@@ -122,3 +122,7 @@
 @media (max-width:520px){.case-nums b{font-size:17px}.case-nums small{font-size:11px}}
 .camp{grid-template-columns:28px 1fr 130px 110px}.camp span{white-space:nowrap}@media (max-width:900px){.camp{grid-template-columns:28px 1fr auto}.camp span:nth-child(2){white-space:normal}}
 .barra .valor{white-space:nowrap;font-size:clamp(15px,1.7vw,24px)}.case-graf{gap:clamp(10px,2.5vw,32px)}
+
+/* aviso de números ilustrativos */
+.card p.exemplo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px;font-size:12px;line-height:1.4}
+.exemplo b{font:600 10px "Saira",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--verde);border:1px solid #3DFFB055;border-radius:99px;padding:2px 8px}
