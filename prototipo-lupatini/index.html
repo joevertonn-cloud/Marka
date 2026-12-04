@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lupatini Beachwear — protótipo motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700&family=Jost:wght@300;400;500&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lupatini-motion.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="lm-header" id="lmHeader">
+  <div class="lm-topbar">
+    <div class="lm-marquee"><div class="lm-marquee__track">
+      <span>Frete grátis acima de R$ 299</span><span>3x sem juros no cartão</span><span>Troca facilitada</span><span>Compra 100% segura</span>
+      <span>Frete grátis acima de R$ 299</span><span>3x sem juros no cartão</span><span>Troca facilitada</span><span>Compra 100% segura</span>
+    </div></div>
+  </div>
+  <div class="lm-nav">
+    <button class="lm-icon" aria-label="Menu" id="lmBurger"><span></span><span></span></button>
+    <nav class="lm-menu">
+      <a href="https://lupatinibeachwear.com.br/biquinis/">Biquínis</a>
+      <a href="https://lupatinibeachwear.com.br/maio/">Maiôs</a>
+      <a href="https://lupatinibeachwear.com.br/casual-saida-de-praia/">Saídas</a>
+    </nav>
+    <a class="lm-logo" href="https://lupatinibeachwear.com.br/"><img src="assets/logo-preto.png" alt="Lupatini Beachwear"></a>
+    <nav class="lm-menu lm-menu--right">
+      <a href="https://lupatinibeachwear.com.br/fitness/">Fitness</a>
+      <a href="https://lupatinibeachwear.com.br/sunga/">Man</a>
+      <a href="https://lupatinibeachwear.com.br/acessorios/">Acessórios</a>
+    </nav>
+    <a class="lm-icon lm-cart" href="https://lupatinibeachwear.com.br/comprar/" aria-label="Sacola">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="lm-hero" id="lmHero">
+  <div class="lm-sun"></div>
+  <canvas class="lm-melt" id="lmMelt" aria-hidden="true"></canvas>
+  <div class="lm-hero__text">
+    <p class="lm-kicker" data-reveal>Coleção Verão 2027</p>
+    <h1 class="lm-hero__title" data-split>Sol, sal<br><em>&amp; você.</em></h1>
+    <p class="lm-hero__sub" data-reveal>Biquínis e maiôs feitos para brilhar no sol, do primeiro mergulho ao pôr do sol.</p>
+    <div class="lm-hero__ctas" data-reveal>
+      <a class="lm-btn" href="https://lupatinibeachwear.com.br/biquinis/"><span>Ver biquínis</span></a>
+      <a class="lm-btn lm-btn--ghost" href="https://lupatinibeachwear.com.br/maio/"><span>Ver maiôs</span></a>
+    </div>
+  </div>
+  <div class="lm-hero__media" data-parallax="0.12">
+    <div class="lm-arch">
+      <img id="lmPicoleImg" src="https://dcdn-us.mitiendanube.com/stores/004/578/397/media/01fc7ec1-mobile1/webp/1024.webp" alt="Biquíni de bolinhas Lupatini">
+    </div>
+    <div class="lm-sticker"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#c">novidades • lupatini • verão • </textPath></text></svg><span>☀</span></div>
+  </div>
+  <svg class="lm-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="lm-wave lm-wave--3" d="M0,50 C240,100 480,0 720,50 C960,100 1200,0 1440,50 L1440,120 L0,120Z"/>
+    <path class="lm-wave lm-wave--2" d="M0,64 C240,24 480,104 720,64 C960,24 1200,104 1440,64 L1440,120 L0,120Z"/>
+    <path class="lm-wave lm-wave--4" d="M0,76 C240,106 480,46 720,76 C960,106 1200,46 1440,76 L1440,120 L0,120Z"/>
+    <path class="lm-wave lm-wave--1" d="M0,90 C240,112 480,68 720,90 C960,112 1200,68 1440,90 L1440,120 L0,120Z"/>
+  </svg>
+</section>
+
+<!-- ============ VARAL ============ -->
+<section class="lm-varal-sec">
+  <div class="lm-head" data-reveal>
+    <p class="lm-kicker">Recém-saídos do mar</p>
+    <h2>Pendurados no <em>varal</em></h2>
+    <p class="lm-head__hint">Passe o mouse (ou o dedo) e sinta a brisa</p>
+  </div>
+  <div class="lm-varal-scroll">
+    <div class="lm-varal" id="lmVaral">
+      <svg class="lm-rope" aria-hidden="true"><path class="lm-rope__base"/><path class="lm-rope__twist"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISTA O QUE TE FAZ BEM ============ -->
+<section class="lm-vista">
+  <div class="lm-vista__media" data-reveal>
+    <div class="lm-arch lm-arch--video">
+      <video src="assets/vista.mp4" poster="assets/vista-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+  </div>
+  <div class="lm-vista__text">
+    <p class="lm-kicker" data-reveal>Lupatini Beachwear</p>
+    <h2 data-reveal>Vista o que<br><em>te faz bem.</em></h2>
+    <p class="lm-vista__p" data-reveal>Peças pensadas para o seu corpo, o seu ritmo e o seu verão. Do bojo torcido ao cortininha, cada detalhe nasce na praia.</p>
+    <a class="lm-btn" href="https://lupatinibeachwear.com.br/biquinis/" data-reveal><span>Conhecer a coleção</span></a>
+  </div>
+</section>
+
+<!-- ============ CATEGORIAS ============ -->
+<section class="lm-cats">
+  <a class="lm-cat" href="https://lupatinibeachwear.com.br/biquinis/" data-reveal>
+    <div class="lm-cat__img"><img src="https://dcdn-us.mitiendanube.com/stores/004/578/397/products/noronha-5527e199f85893ab5017702408720965-640-0.webp" alt="" loading="lazy"></div>
+    <span class="lm-cat__name">Biquínis</span><span class="lm-cat__go">explorar →</span>
+  </a>
+  <a class="lm-cat" href="https://lupatinibeachwear.com.br/maio/" data-reveal>
+    <div class="lm-cat__img"><img src="https://dcdn-us.mitiendanube.com/stores/004/578/397/products/img_4401-88af62bf84218a68ef17698701238582-640-0.webp" alt="" loading="lazy"></div>
+    <span class="lm-cat__name">Maiôs</span><span class="lm-cat__go">explorar →</span>
+  </a>
+  <a class="lm-cat" href="https://lupatinibeachwear.com.br/casual-saida-de-praia/" data-reveal>
+    <div class="lm-cat__img"><img src="https://dcdn-us.mitiendanube.com/stores/004/578/397/products/5-3-1a69e8828a036f1ac217911477164007-640-0.webp" alt="" loading="lazy"></div>
+    <span class="lm-cat__name">Saídas &amp; Praia</span><span class="lm-cat__go">explorar →</span>
+  </a>
+</section>
+
+<!-- ============ MAIS DESEJADOS ============ -->
+<section class="lm-grid-sec">
+  <div class="lm-head" data-reveal>
+    <p class="lm-kicker">Os mais desejados</p>
+    <h2>Escolhidos a dedo <em>pra você</em></h2>
+  </div>
+  <div class="lm-grid" id="lmGrid"></div>
+  <div class="lm-center" data-reveal><a class="lm-btn" href="https://lupatinibeachwear.com.br/biquinis/"><span>Ver toda a coleção</span></a></div>
+</section>
+
+<!-- ============ PISCINA ============ -->
+<section class="lm-pool">
+  <div class="lm-pool__text">
+    <p class="lm-kicker" data-reveal>Mergulhe</p>
+    <h2 data-reveal>Feitos para<br><em>a água.</em></h2>
+    <p class="lm-vista__p" data-reveal>Tecidos que secam rápido, cores que não desbotam no sol e o caimento que você merece.</p>
+    <a class="lm-btn" href="https://lupatinibeachwear.com.br/biquinis/" data-reveal><span>Quero o meu</span></a>
+  </div>
+  <div class="lm-pool__media" data-reveal>
+    <div class="lm-arch lm-arch--video">
+      <video src="assets/piscina.mp4" poster="assets/piscina-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <canvas class="lm-rain" data-rain="pool"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOSSA LOJA ============ -->
+<section class="lm-loja">
+  <svg class="lm-loja__wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,220 C200,120 360,120 520,200 C700,290 860,300 1040,190 C1200,95 1330,120 1440,170 L1440,400 L0,400Z"/></svg>
+  <div class="lm-loja__text">
+    <p class="lm-kicker" data-reveal>Nossa loja</p>
+    <h2 data-reveal>Um pedacinho<br>da praia <em>pra visitar.</em></h2>
+    <p class="lm-vista__p" data-reveal>Venha provar com calma, tomar um café e sair pronta pro verão.</p>
+    <a class="lm-btn lm-btn--ghost" href="https://lupatinibeachwear.com.br/contato/" data-reveal><span>Fale com a gente</span></a>
+  </div>
+  <div class="lm-loja__fotos">
+    <div class="lm-loja__a" data-parallax="0.08" data-reveal><img src="assets/loja-fachada.webp" alt="Fachada da loja Lupatini Beachwear" loading="lazy"></div>
+    <div class="lm-loja__b" data-parallax="-0.1" data-reveal><img src="assets/loja-balcao.webp" alt="Balcão da loja Lupatini Beachwear" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="lm-perks">
+  <div data-reveal><b>Frete grátis</b><span>acima de R$ 299</span></div>
+  <div data-reveal><b>3x sem juros</b><span>no cartão</span></div>
+  <div data-reveal><b>Troca facilitada</b><span>consulte as regras</span></div>
+  <div data-reveal><b>Compra segura</b><span>site 100% protegido</span></div>
+</section>
+</main>
+
+<footer class="lm-footer">
+  <svg class="lm-waves lm-waves--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="lm-wave lm-wave--1" d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,120 L0,120Z"/>
+  </svg>
+  <div class="lm-footer__inner">
+    <img class="lm-footer__logo" src="assets/logo-branco.png" alt="Lupatini Beachwear" loading="lazy">
+    <p class="lm-footer__tag">Vista o que te faz bem.</p>
+    <nav>
+      <a href="https://lupatinibeachwear.com.br/quem-somos">Sobre nós</a>
+      <a href="https://lupatinibeachwear.com.br/politica-de-trocas-e-devolucoes1/">Trocas &amp; devoluções</a>
+      <a href="https://lupatinibeachwear.com.br/contato/">Fale conosco</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ============ CHAPÉU DE PALHA (voa pelo site) ============ -->
+<div class="lm-hat" id="lmHat" aria-hidden="true">
+  <svg viewBox="0 0 240 150">
+    <defs>
+      <pattern id="straw" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <rect width="10" height="10" fill="#E8C98E"/>
+        <rect width="5" height="10" fill="#DDB874"/>
+        <line x1="0" y1="0" x2="0" y2="10" stroke="#C99E55" stroke-width="0.8"/>
+      </pattern>
+      <pattern id="straw2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+        <rect width="8" height="8" fill="#EBCF98"/>
+        <rect width="4" height="8" fill="#DFBC7C"/>
+      </pattern>
+      <radialGradient id="brimShade" cx="50%" cy="40%" r="60%">
+        <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#6b4a1e" stop-opacity=".35"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="120" cy="92" rx="112" ry="40" fill="url(#straw)"/>
+    <ellipse cx="120" cy="92" rx="112" ry="40" fill="url(#brimShade)"/>
+    <ellipse cx="120" cy="92" rx="112" ry="40" fill="none" stroke="#B88A45" stroke-width="2" stroke-dasharray="3 3"/>
+    <path d="M70,88 C68,40 90,22 120,22 C150,22 172,40 170,88 C150,100 90,100 70,88Z" fill="url(#straw2)"/>
+    <path d="M70,88 C68,40 90,22 120,22 C150,22 172,40 170,88" fill="none" stroke="#C49A55" stroke-width="1.5"/>
+    <!-- fita nas cores da marca -->
+    <path d="M70,74 C90,84 150,84 170,74 L170,88 C150,99 90,99 70,88Z" fill="#9BC7BE"/>
+    <path d="M70,80 C90,90 150,90 170,80" fill="none" stroke="#E37949" stroke-width="3"/>
+    <path d="M150,84 c10,6 22,22 18,40 l-8,-2 c2,-14 -6,-26 -14,-32z" fill="#9BC7BE"/>
+    <path d="M156,82 c14,4 30,14 34,30 l-8,1 c-4,-12 -16,-22 -28,-25z" fill="#E37949"/>
+    <circle cx="152" cy="84" r="6" fill="#FAB41F"/>
+  </svg>
+</div>
+
+<script src="lupatini-motion.js"></script>
+</body>
+</html>
