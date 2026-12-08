@@ -32,11 +32,17 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 | Arquivo | O que tem |
 |---|---|
 | `index.html` | Todos os textos e seções do site |
-| `style.css`, `style-v2.css`, `style-v3.css` | Visual (cores, tamanhos, animações) |
+| `style.css`, `style-v2.css`, `style-v3.css`, `style-v4.css` | Visual (cores, tamanhos, animações) |
 | `app.js` | Abertura com a bolinha, painel de performance (números por aba), case |
-| `app-v2.js` | Janela "Ler mais" dos fundadores, prévia do site da Luciany, logo caindo em pedaços |
+| `app-v2.js` | Janela "Ler mais" dos fundadores, logo caindo em pedaços |
 | `app-v3.js` | Criação das logos no card de Branding e rodapé animado |
-| `assets/` | Fotos, logos e prints |
+| `assets/` | Fotos, logos e prints (`case-nome-desk.webp` 960x570 e `case-nome-cel.webp` 300x608) |
+| `llms.txt` | Resumo do site para buscadores de IA |
+
+**Mudou preço, plano ou pergunta do FAQ?** Troque em 3 lugares: no texto do `index.html`, no bloco
+`application/ld+json` (topo do `index.html`) e no `llms.txt`.
+
+**Cliente 5:** no `index.html`, procure por `CLIENTE 5` e troque o card "Em breve" por um igual aos outros.
 
 ## Pendências
 

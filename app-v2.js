@@ -21,21 +21,6 @@
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 })();
 
-/* ---------- prévia ao vivo do site do cliente (carrega só quando aparece) ---------- */
-(() => {
-  const ajusta = () => document.querySelectorAll('.m-vp').forEach(vp => {
-    const fr = vp.querySelector('iframe'); if (!fr) return;
-    fr.style.transform = `scale(${vp.clientWidth / parseFloat(getComputedStyle(fr).width)})`;
-  });
-  const caso = document.getElementById('case2');
-  new IntersectionObserver((es, o) => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    caso.querySelectorAll('iframe[data-src]').forEach(f => { f.src = f.dataset.src; f.removeAttribute('data-src'); });
-    ajusta(); o.disconnect();
-  }), { rootMargin: '400px' }).observe(caso);
-  addEventListener('resize', ajusta); ajusta();
-})();
-
 /* ---------- logo se desprende da home, cai em pedaços e remonta no fim ---------- */
 (() => {
   const hero = document.querySelector('.hero'), heroM = document.querySelector('.hero-m'), alvo = document.getElementById('ctaAlvo');

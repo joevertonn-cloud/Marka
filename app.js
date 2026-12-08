@@ -156,10 +156,7 @@ setInterval(() => {
 
 /* ---------- PAINEL tipo gerenciador ---------- */
 (() => {
-  // Números de novembro do cliente de referência (moda praia), coerentes entre si (ticket médio ~R$ 69):
-  // Total R$ 16.000 em 233 vendas = loja virtual 93 pedidos (R$ 6.400) + WhatsApp 140 vendas (R$ 9.600, 60%).
-  // Anúncios R$ 900 = Meta 640 (120 vendas, R$ 8.240) + Google Shopping 180 (18, R$ 1.240) + TikTok 80 (18, R$ 1.240).
-  // O restante (R$ 5.280) veio do orgânico: Instagram, Google Meu Negócio e clientes que voltaram.
+  // Números ilustrativos (a página avisa), só para mostrar como é o acompanhamento.
   const dados = {
     meta: { k: [['Investimento no mês', 640, 'R$ '], ['Conversas', 800], ['Vendas', 120], ['Retorno', 12.9, '', 'x']],
       r: [['Faturamento', 8240, 'R$ '], ['Vendas', 120], ['Taxa de conversão', 15, '', '%']],
