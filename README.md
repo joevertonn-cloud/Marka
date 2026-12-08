@@ -49,7 +49,9 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 
 O WhatsApp do botão está em `index.html` (procure por `wa.me`).
 
+O e-mail contato@markalab.com.br fica no Zoho Mail (plano grátis, https://mail.zoho.com); o DNS dele está na Cloudflare.
 
-- Instagram e e-mail de contato.
+
+- Instagram.
 - Razão social, CNPJ e endereço no rodapé (procure por `DADOS DA EMPRESA` no `index.html`) e nas páginas `privacidade/` e `termos/`.
 - Antes de instalar pixel da Meta, tag do Google Ads ou Analytics: atualizar a Política de Privacidade (ela diz que o site não usa) e incluir aviso de cookies.
