@@ -43,8 +43,6 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 **Mudou preço, plano ou pergunta do FAQ?** Troque em 3 lugares: no texto do `index.html`, no bloco
 `application/ld+json` (topo do `index.html`) e no `llms.txt`.
 
-**Cliente 5:** no `index.html`, procure por `CLIENTE 5` e troque o card "Em breve" por um igual aos outros.
-
 ## Pendências
 
 O WhatsApp do botão está em `index.html` (procure por `wa.me`).
