@@ -1,0 +1,25 @@
+/* rodapé com informações comerciais */
+.info{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px clamp(24px,5vw,72px);padding:48px clamp(18px,5vw,64px) 36px;border-top:1px solid var(--linha);font-size:14px;color:#AEBAC4}
+.info h2{font:600 15px "Saira",sans-serif;letter-spacing:.04em;color:var(--prata);margin-bottom:10px}
+.info p+p{margin-top:6px}
+.info ul{list-style:none}
+.info a{display:inline-block;padding:5px 0}
+.info a:hover{color:var(--prata);text-decoration:underline;text-underline-offset:4px}
+.info-aviso{grid-column:1/-1;font-size:13px;color:var(--cinza);max-width:900px}
+.info a:focus-visible,.doc a:focus-visible,.doc-rod a:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+@media (max-width:680px){.info{grid-template-columns:1fr;gap:26px}.info a{padding:9px 0}}
+
+/* páginas de privacidade e termos */
+.doc-topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px clamp(18px,4vw,48px);border-bottom:1px solid var(--linha)}
+.doc{max-width:760px;margin:0 auto;padding:clamp(40px,7vw,80px) 18px;color:#C3CDD5;overflow-wrap:break-word}
+.doc h1{font-size:clamp(32px,5vw,50px);color:var(--prata)}
+.doc-data{margin:14px 0 30px;font-size:14px;color:var(--cinza)}
+.doc h2{font-size:23px;color:var(--prata);margin:38px 0 12px}
+.doc p+p,.doc ul+p{margin-top:12px}
+.doc ul{padding-left:20px}
+.doc p+ul{margin-top:12px}
+.doc li+li{margin-top:8px}
+.doc b{color:var(--prata);font-weight:600}
+.doc a{color:var(--verde);text-decoration:underline;text-underline-offset:3px}
+.doc-rod{display:flex;flex-wrap:wrap;gap:10px 24px;padding:26px clamp(18px,4vw,48px);border-top:1px solid var(--linha);font-size:14px;color:var(--cinza)}
+.doc-rod a{text-decoration:underline;text-underline-offset:3px}

@@ -37,6 +37,7 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 | `app-v2.js` | Janela "Ler mais" dos fundadores, logo caindo em pedaços |
 | `app-v3.js` | Criação das logos no card de Branding e rodapé animado |
 | `assets/` | Fotos, logos e prints (`case-nome-desk.webp` 960x570 e `case-nome-cel.webp` 300x608) |
+| `privacidade/`, `termos/`, `legal.css` | Política de Privacidade, Termos de Uso e visual do rodapé |
 | `llms.txt` | Resumo do site para buscadores de IA |
 
 **Mudou preço, plano ou pergunta do FAQ?** Troque em 3 lugares: no texto do `index.html`, no bloco
@@ -50,3 +51,5 @@ O WhatsApp do botão está em `index.html` (procure por `wa.me`).
 
 
 - Instagram e e-mail de contato.
+- Razão social, CNPJ e endereço no rodapé (procure por `DADOS DA EMPRESA` no `index.html`) e nas páginas `privacidade/` e `termos/`.
+- Antes de instalar pixel da Meta, tag do Google Ads ou Analytics: atualizar a Política de Privacidade (ela diz que o site não usa) e incluir aviso de cookies.
