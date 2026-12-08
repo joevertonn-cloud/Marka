@@ -106,3 +106,5 @@
   .secoes7 li{padding:9px 12px}
 }
 @media (prefers-reduced-motion:reduce){.cal span{opacity:1;scale:1}}
+
+.breve{display:inline-block;vertical-align:middle;margin-left:6px;font:600 11px "Saira",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);border:1px dashed var(--verde);border-radius:99px;padding:4px 10px;white-space:nowrap}
