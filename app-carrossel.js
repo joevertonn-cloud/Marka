@@ -1,7 +1,8 @@
 /* ---------- portfólio em carrossel: passa sozinho, com setas e bolinhas ---------- */
 (() => {
   const trilho = document.querySelector('.cs-grade');
-  if (!trilho) return;
+  // sem o CSS do carrossel (cache antigo), deixa a grade como estava
+  if (!trilho || getComputedStyle(trilho).flexWrap !== 'nowrap') return;
   const cards = [...trilho.querySelectorAll('.cs')];
   cards.forEach(c => c.classList.add('ok'));
   const ctrl = document.createElement('div');
