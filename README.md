@@ -36,6 +36,7 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 | `app.js` | Abertura com a bolinha, painel de performance (números por aba), case |
 | `app-v2.js` | Janela "Ler mais" dos fundadores, logo caindo em pedaços |
 | `app-v3.js` | Criação das logos no card de Branding e rodapé animado |
+| `app-carrossel.js` | Carrossel do portfólio (passa sozinho a cada 4,5 s, setas e bolinhas). Card novo: é só copiar um `<article class="cs">` |
 | `assets/` | Fotos, logos e prints (`case-nome-desk.webp` 960x570 e `case-nome-cel.webp` 300x608) |
 | `privacidade/`, `termos/`, `legal.css` | Política de Privacidade, Termos de Uso e visual do rodapé |
 | `llms.txt` | Resumo do site para buscadores de IA |

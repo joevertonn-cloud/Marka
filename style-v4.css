@@ -107,4 +107,19 @@
 }
 @media (prefers-reduced-motion:reduce){.cal span{opacity:1;scale:1}}
 
+/* portfólio em carrossel (app-carrossel.js) */
+.cs-grade{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:6px 2px 10px;margin:0 -2px;overscroll-behavior-x:contain}
+.cs-grade::-webkit-scrollbar{display:none}
+.cs-grade:focus-visible{outline:2px solid var(--verde);outline-offset:4px;border-radius:24px}
+.cs-grade .cs{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
+.cs-ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.cs-seta{width:48px;height:48px;border-radius:50%;border:1px solid var(--linha);background:var(--preto2);color:#E8EDF1;font-size:20px;cursor:pointer;transition:border-color .3s,color .3s,transform .3s var(--ease)}
+.cs-seta:hover{border-color:var(--verde);color:var(--verde);transform:scale(1.06)}
+.cs-seta:focus-visible,.cs-pontos button:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.cs-pontos{display:flex;gap:8px}
+.cs-pontos button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:#2A3139;cursor:pointer;transition:width .4s var(--ease),background .3s}
+.cs-pontos button.on{width:26px;background:var(--verde)}
+@media (max-width:1120px){.cs-grade .cs{flex-basis:calc((100% - 18px)/2)}}
+@media (max-width:680px){.cs-grade .cs{flex-basis:86%}.cs-seta{width:44px;height:44px}}
+
 .breve{display:inline-block;vertical-align:middle;margin-left:6px;font:600 11px "Saira",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);border:1px dashed var(--verde);border-radius:99px;padding:4px 10px;white-space:nowrap}
