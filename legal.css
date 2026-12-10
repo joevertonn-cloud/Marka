@@ -31,3 +31,9 @@
 .doc a{color:var(--verde);text-decoration:underline;text-underline-offset:3px}
 .doc-rod{display:flex;flex-wrap:wrap;gap:10px 24px;padding:26px clamp(18px,4vw,48px);border-top:1px solid var(--linha);font-size:14px;color:var(--cinza)}
 .doc-rod a{text-decoration:underline;text-underline-offset:3px}
+
+/* aviso de cookies (consent.js): só aparece quando o pixel ou a tag do Google estão configurados */
+.cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:760px;margin:0 auto;padding:16px 18px;background:#0E1014F2;border:1px solid var(--linha);border-radius:18px;backdrop-filter:blur(12px);font-size:14px;color:#C3CDD5;box-shadow:0 20px 50px #0008}
+.cookies a{color:var(--verde);text-decoration:underline;text-underline-offset:3px}
+.cookies div{display:flex;gap:8px;flex:none}
+@media (max-width:600px){.cookies{flex-direction:column;align-items:stretch}.cookies div .btn{flex:1;justify-content:center}}

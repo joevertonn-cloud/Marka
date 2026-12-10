@@ -36,6 +36,7 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 | `app.js` | Abertura com a bolinha, painel de performance (números por aba), case |
 | `app-v2.js` | Janela "Ler mais" dos fundadores, logo caindo em pedaços |
 | `app-v3.js` | Criação das logos no card de Branding e rodapé animado |
+| `consent.js` | Aviso de cookies; carrega o pixel da Meta e a tag do Google só com o aceite |
 | `app-carrossel.js` | Carrossel do portfólio (passa sozinho a cada 4,5 s, setas e bolinhas). Card novo: é só copiar um `<article class="cs">` |
 | `assets/` | Fotos, logos e prints (`case-nome-desk.webp` 960x570 e `case-nome-cel.webp` 300x608) |
 | `privacidade/`, `termos/`, `legal.css` | Política de Privacidade, Termos de Uso e visual do rodapé |
@@ -53,4 +54,6 @@ O e-mail contato@markalab.com.br fica no Zoho Mail (plano grátis, https://mail.
 
 
 - Razão social, CNPJ e endereço no rodapé (procure por `DADOS DA EMPRESA` no `index.html`) e nas páginas `privacidade/` e `termos/`.
-- Antes de instalar pixel da Meta, tag do Google Ads ou Analytics: atualizar a Política de Privacidade (ela diz que o site não usa) e incluir aviso de cookies.
+- Pixel da Meta e tag do Google: a Política de Privacidade e o aviso de cookies já estão prontos (`consent.js`). Para ligar, preencha
+  `META_PIXEL_ID` e/ou `GOOGLE_TAG_ID` no topo do `consent.js` e publique. O aviso aparece sozinho, as ferramentas só carregam
+  depois do "Aceitar", e cada clique em botão de WhatsApp conta como contato. Com os dois vazios, nada aparece.
