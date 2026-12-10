@@ -217,13 +217,13 @@ setInterval(() => {
   });
 })();
 
-/* ---------- CASE: R$ 2 mil -> R$ 16 mil ---------- */
+/* ---------- CASE: crescimento em % (sem mostrar faturamento em reais) ---------- */
 (() => {
   const c = $('#case');
   c.addEventListener('visivel', () => {
     const t0 = performance.now(), dur = reduz ? 1 : 2200;
-    const f = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3), v = 2 + 14 * e;
-      $('#caseNum').textContent = 'R$ ' + Math.round(v) + ' mil'; $('#caseX').textContent = Math.max(1, Math.round(v / 2)) + 'x';
+    const f = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3), v = 700 * e;
+      $('#caseNum').textContent = '+' + Math.round(v) + '%'; $('#caseX').textContent = Math.max(1, Math.round(1 + v / 100)) + 'x';
       if (k < 1) requestAnimationFrame(f); };
     requestAnimationFrame(f);
   });
