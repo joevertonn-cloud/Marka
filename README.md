@@ -45,8 +45,6 @@ clique nos três pontinhos → "Reverter para esta implantação" e o site volta
 
 ## Pendências
 
-- João Félix: o card aponta para a prévia (procure por `joaofelix-previa` no `index.html`). Quando o domínio dele
-  estiver no ar, trocar o link, o nome na barra do print e a linha dele no `llms.txt`.
 
 O WhatsApp do botão está em `index.html` (procure por `wa.me`).
 
