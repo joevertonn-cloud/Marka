@@ -1,8 +1,8 @@
 # Marka Lab
 
-> Agência boutique para pequenas empresas: sites que vendem, Meta Ads e Google Ads, Google Meu Negócio e Instagram. Planos a partir de R$ 297/mês.
+> Mini site em 7 dias que leva cliente pro seu WhatsApp. A partir de R$ 399, sem mensalidade. Sites, anúncios e Instagram para pequenas empresas e prestadores de serviço.
 
-Agência de 2 fundadores: Gabriel J. (conteúdo, YouTube e IA) e Joeverton R. (design gráfico, tráfego pago e e-commerce). Trabalha com poucos clientes por vez.
+Agência boutique de 2 fundadores: Joeverton R. (sites, tráfego pago Meta, Google e TikTok, TikTok Shop, e-commerce) e Gabriel J. (conteúdo, crescimento de redes sociais, roteiros, edição de vídeo a partir do material bruto do cliente, postagens). Trabalha com poucos clientes por vez. Tudo leva pro WhatsApp.
 
 Site: https://markalab.com.br/
 WhatsApp: +55 11 96989-8045
@@ -10,15 +10,23 @@ E-mail: contato@markalab.com.br
 Instagram: https://www.instagram.com/maarkalab/
 
 ## Serviços
-- Sites que vendem: onepage com até 7 seções, com motion, para computador e celular.
-- Tráfego + Google Meu Negócio: Meta Ads, Google Ads e perfil otimizado no mapa.
-- Conteúdo e Instagram: 8 peças por mês (4 carrosséis, 2 reels, 2 posts estáticos).
+- Site que vende: mini site ou portfólio, pronto em 7 dias, com botão direto pro WhatsApp. Sem mensalidade obrigatória.
+- Gente nova chegando: anúncio no Instagram, no Google e no TikTok pra quem já procura o que o cliente vende.
+- Instagram que não para: roteiro, o cliente grava no celular, a Marka Lab edita e posta. Carrossel, reels e post toda semana.
 
-## Planos
-- Site Avulso: R$ 1.490 único (+ R$ 497/ano de renovação). Para quem só quer o site no ar por 12 meses, sem mensalidade. Onepage até 7 seções, Domínio, Hospedagem 1º ano, SSL, SEO básico. Não inclui: atualização mensal, redes sociais, tráfego. Renovação anual R$ 497: domínio + hospedagem + atualização técnica + 1 atualização de dados.
-- Site Profissional Imersivo: R$ 297/mês. Onepage até 7 seções, Hospedagem, SSL e domínio, SEO básico, 1 atualização por mês com contato proativo. Permanência mínima: 6 meses.
-- Presença + Crescimento: R$ 697/mês. Tudo do Plano 1, mais: Instagram: 8 peças/mês, Google Meu Negócio completo com pedido de avaliação, Roteiro de vídeo.
-- Alavancagem: R$ 1.497/mês (R$ 797 de gestão mensal + R$ 700 de verba). Tudo do Plano 2, mais: Tráfego pago com verba embutida. Entrada: R$ 997/mês (R$ 497 de gestão mensal + R$ 500 de verba). Verba é teto mensal, não acumula. Não prometemos número exato de leads.
+## Planos avulsos (paga uma vez, site no ar por 12 meses, sem mensalidade)
+- Mini Site / Portfólio Essencial: R$ 399 único (Pix à vista ou 2x de R$ 199,50 no cartão). Onepage até 5 seções, domínio por 1 ano, hospedagem, SSL, SEO básico, 1 revisão, entrega em 7 dias úteis. Opcional ao fechar: 2º ano por R$ 149 (renovação do domínio, mais 12 meses no ar e 1 atualização), total R$ 548.
+- Portfólio Empresarial: R$ 799 único. Onepage até 7 seções, galeria de trabalhos, depoimentos, FAQ, Google Meu Negócio básico, botão de WhatsApp com mensagem pronta por serviço, domínio por 1 ano, hospedagem, SSL, SEO básico, 1 revisão.
+- Site Profissional E-commerce (vitrine): R$ 1.490 único. Até 7 seções, produtos otimizados pro Google. Loja completa com carrinho e checkout é orçada à parte.
+- Renovação depois de 12 meses: R$ 249, com 1 atualização. Mesmo domínio, o endereço não muda.
+
+## Planos mensais
+- Acompanhamento: R$ 297/mês. Site + 1 atualização por mês + suporte. Permanência mínima de 6 meses.
+- Presença + Crescimento: R$ 697/mês. Tudo do Acompanhamento, mais: Instagram 8 peças/mês (4 carrosséis, 2 reels editados a partir do material bruto do cliente, 2 posts estáticos), Google Meu Negócio completo com pedido de avaliação, roteiro de vídeo.
+- Alavancagem: R$ 1.497/mês (R$ 797 de gestão mensal + R$ 700 de verba). Tudo do Presença + Crescimento, mais: anúncios no Meta Ads, Google Ads e TikTok Ads, e TikTok Shop. Entrada: R$ 997/mês (R$ 497 de gestão + R$ 500 de verba). Verba é teto mensal, não acumula. Sem promessa de número exato de clientes.
+
+## Teste grátis
+Página grátis por 7 dias, no subdomínio da Marka Lab, com a marca da Marka Lab, sem domínio próprio, sem anúncio e sem Instagram. Depois de 7 dias, vira Mini Site por R$ 399 ou sai do ar.
 
 ## Clientes
 - Lupatini Beachwear, e-commerce de moda praia, Uberlândia (MG): https://lupatinibeachwear.com.br
@@ -28,12 +36,12 @@ Instagram: https://www.instagram.com/maarkalab/
 - João Félix, nutrição esportiva e clínica, Olinda (PE) e online: https://joaofelixnutri.com.br/
 
 ## Perguntas frequentes
-**Preciso pagar a verba do anúncio à parte?** No Plano 3 não, ela já está embutida. Nos outros, tráfego é à parte.
+**Preciso pagar mensalidade?** Não. No avulso você paga uma vez e o site fica no ar por 12 meses.
 
-**E se eu só quiser o site?** Tem o Site Avulso por 12 meses, R$ 1.490 + renovação R$ 497/ano.
+**E depois de 12 meses?** Renova o domínio por R$ 249, com 1 atualização, e fica no ar por mais 12 meses.
 
-**Vocês gravam o vídeo?** Não, você grava o bruto no celular com nosso roteiro e a gente edita.
+**Vocês gravam o vídeo?** Não. Você grava o bruto no celular com nosso roteiro e a gente edita.
 
-**Quanto tempo para o site ficar no ar?** 7 a 10 dias úteis após o briefing.
+**Quanto tempo pra ficar no ar?** 7 dias úteis após o briefing.
 
-**Posso cancelar quando quiser?** Sim, após a permanência mínima do plano mensal. No avulso, vale por 12 meses.
+**Posso parcelar?** Sim. O Mini Site sai em 2x de R$ 199,50 no cartão.

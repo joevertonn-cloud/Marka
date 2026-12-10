@@ -123,3 +123,25 @@
 @media (max-width:680px){.cs-grade .cs{flex-basis:86%}.cs-seta{width:44px;height:44px}}
 
 .breve{display:inline-block;vertical-align:middle;margin-left:6px;font:600 11px "Saira",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);border:1px dashed var(--verde);border-radius:99px;padding:4px 10px;white-space:nowrap}
+
+/* v6: por que a Marka Lab, planos avulso + mensal */
+.porque{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pq{display:flex;flex-direction:column;gap:10px;padding:26px 22px}
+.pq-n{font:600 13px "Saira",sans-serif;letter-spacing:.2em;color:var(--verde)}
+.pq h4{font-size:21px}
+.pq p{font-size:15px;color:#AEBAC4}
+.porque .pq:nth-child(2){transition-delay:.08s}.porque .pq:nth-child(3){transition-delay:.16s}.porque .pq:nth-child(4){transition-delay:.24s}
+.em-breve{margin-top:18px;font-size:14px;color:var(--cinza)}
+.em-breve .breve{margin:0 8px 0 0}
+.pl-grupo{margin:clamp(30px,4vw,48px) 0 18px}
+.secao-cab+.pl-grupo{margin-top:0}
+.pl-gtag{font:600 12px "Saira",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--verde)}
+.pl-grupo h3{margin-top:6px;font-size:clamp(20px,2.2vw,28px)}
+.planos3{grid-template-columns:repeat(3,1fr)}
+.pl-caixa{margin-top:16px;border:1px dashed #2A3139;border-radius:18px;padding:18px 22px;font-size:15px;color:#AEBAC4}
+.pl-caixa b{display:block;font:600 17px "Saira",sans-serif;color:var(--prata);margin-bottom:4px}
+.pl-free{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:28px;border-style:solid;border-color:#1D3B30;background:#3DFFB008}
+.pl-free .pl-gtag{margin-bottom:6px}
+.pl-free .btn{flex:none}
+@media (max-width:1120px){.porque{grid-template-columns:1fr 1fr}.planos.planos3{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.porque,.planos.planos3{grid-template-columns:1fr}.pl-free{flex-direction:column;align-items:flex-start}.pl-free .btn{width:100%;justify-content:center}}
